@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gallery | NextGen AI Academy</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">NextGen AI</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="gallery.html" class="active">Gallery</a></li>
+
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>Campus Gallery</h1>
+
+<p>
+
+Take a look at our AI Labs, Coding Classrooms, Smart Campus,
+Hackathons and Student Activities.
+
+</p>
+
+<a href="admission.html" class="btn">Join Today</a>
+
+</div>
+
+<div class="hero-right">
+
+<img src="images/campus1.jpg" alt="Campus">
+
+</div>
+
+</section>
+
+<!-- Portrait Slider -->
+
+<section class="gallery">
+
+<h2>Student Activities</h2>
+
+<p class="subtitle">
+
+Coding competitions, workshops and AI practical sessions.
+
+</p>
+
+<div class="swiper portraitSwiper">
+
+<div class="swiper-wrapper">
+
+<div class="swiper-slide">
+<img src="images/student1.jpg">
+</div>
+
+<div class="swiper-slide">
+<img src="images/student2.jpg">
+</div>
+
+<div class="swiper-slide">
+<img src="images/student3.jpg">
+</div>
+
+<div class="swiper-slide">
+<img src="images/student4.jpg">
+</div>
+
+</div>
+
+<div class="swiper-pagination"></div>
+
+</div>
+
+</section>
+
+<!-- Landscape Slider -->
+
+<section class="gallery">
+
+<h2>Campus Infrastructure</h2>
+
+<p class="subtitle">
+
+Smart classrooms, seminar halls and AI laboratories.
+
+</p>
+
+<div class="swiper campusSwiper">
+
+<div class="swiper-wrapper">
+
+<div class="swiper-slide">
+<img src="images/campus1.jpg">
+</div>
+
+<div class="swiper-slide">
+<img src="images/campus2.jpg">
+</div>
+
+<div class="swiper-slide">
+<img src="images/campus3.jpg">
+</div>
+
+<div class="swiper-slide">
+<img src="images/campus4.jpg">
+</div>
+
+<div class="swiper-slide">
+<img src="images/campus5.jpg">
+</div>
+
+</div>
+
+<div class="swiper-pagination"></div>
+
+</div>
+
+</section>
+
+<!-- Events -->
+
+<section class="why-us">
+
+<h2>Events & Workshops</h2>
+
+<div class="features">
+
+<div class="feature-card" data-aos="zoom-in">
+
+<i class="fas fa-laptop-code"></i>
+
+<h3>Hackathon</h3>
+
+<p>Students build innovative AI and Web applications.</p>
+
+</div>
+
+<div class="feature-card" data-aos="zoom-in">
+
+<i class="fas fa-robot"></i>
+
+<h3>AI Bootcamp</h3>
+
+<p>Hands-on Machine Learning and Deep Learning workshops.</p>
+
+</div>
+
+<div class="feature-card" data-aos="zoom-in">
+
+<i class="fas fa-users"></i>
+
+<h3>Seminars</h3>
+
+<p>Industry experts conduct technical seminars every month.</p>
+
+</div>
+
+<div class="feature-card" data-aos="zoom-in">
+
+<i class="fas fa-award"></i>
+
+<h3>Certification Day</h3>
+
+<p>Students receive certificates after successful completion.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-box">
+
+<h3>NextGen AI Academy</h3>
+
+<p>
+
+Empowering students through AI, Coding and Future Technologies.
+
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="faculty.html">Faculty</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Follow Us</h3>
+
+<div class="footer-social">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© 2026 NextGen AI Academy | All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init({
+duration:1000,
+once:true
+});
+
+new Swiper(".portraitSwiper",{
+loop:true,
+autoplay:{
+delay:2500
+},
+pagination:{
+el:".portraitSwiper .swiper-pagination",
+clickable:true
+}
+});
+
+new Swiper(".campusSwiper",{
+loop:true,
+autoplay:{
+delay:3000
+},
+pagination:{
+el:".campusSwiper .swiper-pagination",
+clickable:true
+}
+});
+
+</script>
+
+</body>
+
+</html>

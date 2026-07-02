@@ -1,0 +1,54 @@
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+    padding:20px;
+}
+
+.nav-links{
+    flex-direction:column;
+    margin-top:20px;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+    height:auto;
+    padding:120px 20px;
+}
+
+.hero-left,
+.hero-right{
+    width:100%;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+.features,
+.course-container,
+.specialization-container,
+.language-container{
+    grid-template-columns:1fr;
+}
+
+}
+@media(min-width:769px) and (max-width:1024px){
+
+.features,
+.course-container,
+.specialization-container,
+.language-container{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.hero{
+
+padding:100px 5%;
+
+}
+
+}
